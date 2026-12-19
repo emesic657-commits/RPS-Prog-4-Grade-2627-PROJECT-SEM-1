@@ -40,6 +40,7 @@ bool VitalsCPU::JG_CRITICAL() {
 
 // TODO 7: Branch if patient is stable (Stable Green).
 // Return true if neither DangerFlag nor HypoxiaFlag is set, otherwise false.
+// Day 4: Stable Green branch check (true if neither DangerFlag nor HypoxiaFlag is set)
 bool VitalsCPU::JLE_STABLE() {
     return !DangerFlag && !HypoxiaFlag;
 }
