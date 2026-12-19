@@ -25,6 +25,7 @@ void VitalsCPU::COMPUTE_SEVERITY() {
 // TODO 5: Compare heart rate with threshold and evaluate oxygen levels.
 // Set DangerFlag = true if AX > BX (cardiac distress / tachycardia), otherwise false.
 // Set HypoxiaFlag = true if CX < 92 (blood oxygen dangerously low), otherwise false.
+// Day 3: boundary check (AX == BX, CX == 92 -> flags false; AX > BX -> DangerFlag true; CX < 92 -> HypoxiaFlag true)
 void VitalsCPU::CMP_VITALS() {
     DangerFlag = (AX > BX);
     HypoxiaFlag = (CX < 92);
