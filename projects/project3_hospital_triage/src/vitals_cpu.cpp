@@ -37,7 +37,7 @@ void VitalsCPU::CMP_VITALS() {
 bool VitalsCPU::JG_CRITICAL() {
     return DangerFlag || HypoxiaFlag;
 }
-
+// Day 5: Final simulation verified (hospital_triage) and comments polished
 // TODO 7: Branch if patient is stable (Stable Green).
 // Return true if neither DangerFlag nor HypoxiaFlag is set, otherwise false.
 // Day 4: Stable Green branch check (true if neither DangerFlag nor HypoxiaFlag is set)
