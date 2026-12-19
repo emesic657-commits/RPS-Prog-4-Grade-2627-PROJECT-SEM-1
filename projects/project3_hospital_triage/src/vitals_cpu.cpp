@@ -17,6 +17,7 @@ void VitalsCPU::MOV_CX(int val) {
 
 // TODO 4: Compute clinical severity score into register DX.
 // Formula: DX = (AX / 10) + (100 - CX)
+// Day 2: severity formula check
 void VitalsCPU::COMPUTE_SEVERITY() {
     DX = (AX / 10) + (100 - CX);
 }
