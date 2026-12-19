@@ -33,6 +33,7 @@ void VitalsCPU::CMP_VITALS() {
 
 // TODO 6: Branch if patient is in critical condition (Code Red).
 // Return true if DangerFlag is true OR HypoxiaFlag is true, otherwise false.
+// Day 4: Code Red branch check (true if DangerFlag or HypoxiaFlag is set)
 bool VitalsCPU::JG_CRITICAL() {
     return DangerFlag || HypoxiaFlag;
 }
